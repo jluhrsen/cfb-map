@@ -18,6 +18,24 @@
     "division": "nfl"
   },
   {
+    "id": "nfl-401873119",
+    "week": 14,
+    "date": "2026-12-13",
+    "day": "Sunday",
+    "kickoff": "10a",
+    "home": "Cincinnati Bengals",
+    "away": "Kansas City Chiefs",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+    "venue": {
+      "name": "Paycor Stadium",
+      "lat": 39.0954,
+      "lng": -84.516
+    },
+    "missingVenue": false,
+    "division": "nfl"
+  },
+  {
     "id": "nfl-401873110",
     "week": 14,
     "date": "2026-12-13",
@@ -175,24 +193,6 @@
       "name": "Allegiant Stadium",
       "lat": 36.0909,
       "lng": -115.1833
-    },
-    "missingVenue": false,
-    "division": "nfl"
-  },
-  {
-    "id": "nfl-401873119",
-    "week": 14,
-    "date": "2026-12-13",
-    "day": "Sunday",
-    "kickoff": "1:25p",
-    "home": "Cincinnati Bengals",
-    "away": "Kansas City Chiefs",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-    "venue": {
-      "name": "Paycor Stadium",
-      "lat": 39.0954,
-      "lng": -84.516
     },
     "missingVenue": false,
     "division": "nfl"

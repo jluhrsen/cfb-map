@@ -1,23 +1,5 @@
 [
   {
-    "id": "nfl-401873094",
-    "week": 12,
-    "date": "2026-11-30",
-    "day": "Monday",
-    "kickoff": "5:15p",
-    "home": "Tampa Bay Buccaneers",
-    "away": "Carolina Panthers",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-    "venue": {
-      "name": "Raymond James Stadium",
-      "lat": 27.9759,
-      "lng": -82.5033
-    },
-    "missingVenue": false,
-    "division": "nfl"
-  },
-  {
     "id": "nfl-401873079",
     "week": 12,
     "date": "2026-11-25",
@@ -283,6 +265,24 @@
       "name": "Huntington Bank Field",
       "lat": 41.5061,
       "lng": -81.6995
+    },
+    "missingVenue": false,
+    "division": "nfl"
+  },
+  {
+    "id": "nfl-401873094",
+    "week": 12,
+    "date": "2026-11-30",
+    "day": "Monday",
+    "kickoff": "5:15p",
+    "home": "Tampa Bay Buccaneers",
+    "away": "Carolina Panthers",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+    "venue": {
+      "name": "Raymond James Stadium",
+      "lat": 27.9759,
+      "lng": -82.5033
     },
     "missingVenue": false,
     "division": "nfl"
