@@ -1,27 +1,5 @@
 [
   {
-    "id": "2026-ncaa-401869533",
-    "sourceId": 401869533,
-    "sourceWeek": 14,
-    "week": 15,
-    "date": "2026-12-04",
-    "day": "Friday",
-    "kickoff": "5p",
-    "home": "Utah",
-    "away": "Texas Tech",
-    "homeDivision": "fbs",
-    "awayDivision": "fbs",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-    "awayLogo": null,
-    "venue": {
-      "name": "AT&T Stadium",
-      "lat": 32.7473,
-      "lng": -97.0945
-    },
-    "missingVenue": false,
-    "division": "fbs"
-  },
-  {
     "id": "2026-ncaa-401869542",
     "sourceId": 401869542,
     "sourceWeek": 14,
@@ -44,23 +22,23 @@
     "division": "fbs"
   },
   {
-    "id": "2026-ncaa-401858318",
-    "sourceId": 401858318,
+    "id": "2026-ncaa-401869533",
+    "sourceId": 401869533,
     "sourceWeek": 14,
     "week": 15,
-    "date": "2026-12-05",
-    "day": "Saturday",
-    "kickoff": "9a",
-    "home": "Miami",
-    "away": "Wake Forest",
+    "date": "2026-12-04",
+    "day": "Friday",
+    "kickoff": "5p",
+    "home": "Utah",
+    "away": "Texas Tech",
     "homeDivision": "fbs",
     "awayDivision": "fbs",
-    "homeLogo": null,
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
     "awayLogo": null,
     "venue": {
-      "name": "Bank of America Stadium",
-      "lat": 35.2258,
-      "lng": -80.8528
+      "name": "AT&T Stadium",
+      "lat": 32.7473,
+      "lng": -97.0945
     },
     "missingVenue": false,
     "division": "fbs"
@@ -88,6 +66,28 @@
     "division": "fbs"
   },
   {
+    "id": "2026-ncaa-401858318",
+    "sourceId": 401858318,
+    "sourceWeek": 14,
+    "week": 15,
+    "date": "2026-12-05",
+    "day": "Saturday",
+    "kickoff": "9a",
+    "home": "Miami",
+    "away": "Wake Forest",
+    "homeDivision": "fbs",
+    "awayDivision": "fbs",
+    "homeLogo": null,
+    "awayLogo": null,
+    "venue": {
+      "name": "Bank of America Stadium",
+      "lat": 35.2258,
+      "lng": -80.8528
+    },
+    "missingVenue": false,
+    "division": "fbs"
+  },
+  {
     "id": "2026-ncaa-401869545",
     "sourceId": 401869545,
     "sourceWeek": 14,
@@ -110,28 +110,6 @@
     "division": "fbs"
   },
   {
-    "id": "2026-ncaa-401869534",
-    "sourceId": 401869534,
-    "sourceWeek": 14,
-    "week": 15,
-    "date": "2026-12-05",
-    "day": "Saturday",
-    "kickoff": "5p",
-    "home": "Indiana",
-    "away": "UCLA",
-    "homeDivision": "fbs",
-    "awayDivision": "fbs",
-    "homeLogo": null,
-    "awayLogo": null,
-    "venue": {
-      "name": "Lucas Oil Stadium",
-      "lat": 39.7601,
-      "lng": -86.1639
-    },
-    "missingVenue": false,
-    "division": "fbs"
-  },
-  {
     "id": "2026-ncaa-401869532",
     "sourceId": 401869532,
     "sourceWeek": 14,
@@ -149,6 +127,28 @@
       "name": "Alamodome",
       "lat": 29.4191,
       "lng": -98.4737
+    },
+    "missingVenue": false,
+    "division": "fbs"
+  },
+  {
+    "id": "2026-ncaa-401869534",
+    "sourceId": 401869534,
+    "sourceWeek": 14,
+    "week": 15,
+    "date": "2026-12-05",
+    "day": "Saturday",
+    "kickoff": "5p",
+    "home": "Indiana",
+    "away": "UCLA",
+    "homeDivision": "fbs",
+    "awayDivision": "fbs",
+    "homeLogo": null,
+    "awayLogo": null,
+    "venue": {
+      "name": "Lucas Oil Stadium",
+      "lat": 39.7601,
+      "lng": -86.1639
     },
     "missingVenue": false,
     "division": "fbs"
